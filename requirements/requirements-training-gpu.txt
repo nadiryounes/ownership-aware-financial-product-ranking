@@ -1,0 +1,9 @@
+# Level 2 — GPU training environment (adds PyTorch for sequential GRU).
+# Directly attested by ENSET M06 aggregate manifest on NVIDIA A10 GPU (Python 3.12.3):
+#   torch==2.11.0+cu128
+# Install PyTorch first from the official CUDA wheel index matching your driver, e.g.:
+#   pip install torch==2.11.0+cu128 --index-url https://download.pytorch.org/whl/cu128
+# Then install the CPU scientific stack:
+#   pip install -r requirements/requirements-training-cpu.txt
+-r requirements-training-cpu.txt
+torch==2.11.0+cu128

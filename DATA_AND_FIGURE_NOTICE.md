@@ -1,0 +1,5 @@
+# Data, figures and third-party rights
+
+The MIT license covers the authors' original software and its software documentation. It does not license the Santander dataset, third-party libraries, the article, the scientific figures or the aggregate research data in `data/`. No separate open-data or figure license is asserted. The 24-row catalog is a researcher-defined synthetic experimental template, not bank-supplied prices, margins, regulatory rules or customer records.
+
+The aggregate tables and figures are supplied for verification of the reported experiments. Obtain the original dataset independently through the [Santander Product Recommendation competition](https://www.kaggle.com/competitions/santander-product-recommendation), subject to its terms. No customer-level data, original recommendation lists, model checkpoints or private score matrices are distributed. Three aggregate tables contain small nonzero counts; they contain no customer identifiers. Author approval to retain them is not a substitute for compliance with dataset terms and institutional data-governance and IP requirements. Third-party libraries retain their own licenses.

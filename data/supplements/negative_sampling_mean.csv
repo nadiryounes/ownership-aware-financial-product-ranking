@@ -1,0 +1,8 @@
+variant,ndcg@5
+corrected_population_aligned_non_adopters,0.0534463165224
+corrected_primary_ratio4_noreplace,0.0534668753267
+corrected_ratio1,0.0533023103488
+corrected_ratio2,0.0534123306482
+corrected_ratio8,0.0534421206606
+corrected_with_replacement,0.0534391618007
+historical_repro_unmasked_comparison,0.0535102021903

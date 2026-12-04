@@ -1,0 +1,208 @@
+{
+  "schema_version": "0.7.0-c-b01-v1",
+  "family": "ownership_history_gbdt",
+  "comparator_preserved_separately": "gradient_boosting",
+  "selection_origin": "2015-07-28",
+  "outer_cutoffs": [
+    "2015-11-28",
+    "2015-12-28",
+    "2016-01-28"
+  ],
+  "outer_horizon_months": 4,
+  "tuning_seeds": [
+    42
+  ],
+  "fit_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "tie_break_policy": "deterministic_proposed_v2",
+  "tie_tol": 1e-06,
+  "max_configs_budget": 24,
+  "total_configs": 18,
+  "unknown_state_handling": "preserve_unknown_and_absent_as_NaN_native_hist_gbdt_never_zero_imputed",
+  "honest_reporting_rule": "If ownership_history_gbdt outperforms HPRR on outer cutoffs, preserve and report that result in full.",
+  "explicit_configurations": [
+    {
+      "configuration_id": "ownership_gbdt_01",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 100,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 1500
+    },
+    {
+      "configuration_id": "ownership_gbdt_02",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 100,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 3100
+    },
+    {
+      "configuration_id": "ownership_gbdt_03",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 100,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 63,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 6300
+    },
+    {
+      "configuration_id": "ownership_gbdt_04",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 100,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 15,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 1500
+    },
+    {
+      "configuration_id": "ownership_gbdt_05",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 100,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 31,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 3100
+    },
+    {
+      "configuration_id": "ownership_gbdt_06",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 100,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 63,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 6300
+    },
+    {
+      "configuration_id": "ownership_gbdt_07",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 200,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 3000
+    },
+    {
+      "configuration_id": "ownership_gbdt_08",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 200,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 6200
+    },
+    {
+      "configuration_id": "ownership_gbdt_09",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 200,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 63,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 12600
+    },
+    {
+      "configuration_id": "ownership_gbdt_10",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 200,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 15,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 3000
+    },
+    {
+      "configuration_id": "ownership_gbdt_11",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 200,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 31,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 6200
+    },
+    {
+      "configuration_id": "ownership_gbdt_12",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 200,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 63,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 12600
+    },
+    {
+      "configuration_id": "ownership_gbdt_13",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 300,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 4500
+    },
+    {
+      "configuration_id": "ownership_gbdt_14",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 300,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 9300
+    },
+    {
+      "configuration_id": "ownership_gbdt_15",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 300,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 63,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 18900
+    },
+    {
+      "configuration_id": "ownership_gbdt_16",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 300,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 15,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 4500
+    },
+    {
+      "configuration_id": "ownership_gbdt_17",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 300,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 31,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 9300
+    },
+    {
+      "configuration_id": "ownership_gbdt_18",
+      "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+      "max_iter": 300,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 63,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 50,
+      "parameter_complexity": 18900
+    }
+  ]
+}

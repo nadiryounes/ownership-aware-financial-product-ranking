@@ -1,0 +1,25 @@
+product_id,product_name,category,min_age,max_age,business_priority,expected_margin,contact_cost,base_conversion_rate,risk_level,metadata_origin,regulatory_validated,monetary_unit
+ahor_fin,Savings account,savings,18,99,1.0,80,1.5,0.025,low,researcher_defined_experimental_heuristic,False,abstract_unit
+aval_fin,Guarantees,credit,21,75,0.8,180,4.0,0.025,high,researcher_defined_experimental_heuristic,False,abstract_unit
+cco_fin,Current account,accounts,18,99,1.2,70,1.2,0.025,low,researcher_defined_experimental_heuristic,False,abstract_unit
+cder_fin,Derivatives account,investment,25,75,0.55,260,6.0,0.025,high,researcher_defined_experimental_heuristic,False,abstract_unit
+cno_fin,Payroll account,accounts,18,70,1.35,110,1.5,0.025,low,researcher_defined_experimental_heuristic,False,abstract_unit
+ctju_fin,Junior account,accounts,0,25,0.7,40,1.0,0.025,low,researcher_defined_experimental_heuristic,False,abstract_unit
+ctma_fin,Mas particular account,accounts,18,99,0.9,65,1.2,0.025,low,researcher_defined_experimental_heuristic,False,abstract_unit
+ctop_fin,Particular account,accounts,18,99,0.9,65,1.2,0.025,low,researcher_defined_experimental_heuristic,False,abstract_unit
+ctpp_fin,Particular Plus account,accounts,18,99,1.0,75,1.3,0.025,low,researcher_defined_experimental_heuristic,False,abstract_unit
+deco_fin,Short-term deposit,deposits,18,85,0.95,125,2.0,0.025,medium,researcher_defined_experimental_heuristic,False,abstract_unit
+dela_fin,Long-term deposit,deposits,18,85,0.95,170,2.2,0.025,medium,researcher_defined_experimental_heuristic,False,abstract_unit
+deme_fin,Medium-term deposit,deposits,18,85,0.95,145,2.0,0.025,medium,researcher_defined_experimental_heuristic,False,abstract_unit
+ecue_fin,e-account,digital_services,18,99,1.1,55,0.8,0.025,low,researcher_defined_experimental_heuristic,False,abstract_unit
+fond_fin,Investment fund,investment,21,80,0.85,240,5.0,0.025,high,researcher_defined_experimental_heuristic,False,abstract_unit
+hip_fin,Mortgage,loan,21,75,0.7,500,8.0,0.025,high,researcher_defined_experimental_heuristic,False,abstract_unit
+nom_pens,Nom Pens,other,18,99,1.0,120,2.0,0.025,medium,researcher_defined_experimental_heuristic,False,abstract_unit
+nomina,Nomina,other,18,99,1.0,120,2.0,0.025,medium,researcher_defined_experimental_heuristic,False,abstract_unit
+plan_fin,Pension plan,pension,21,80,0.9,210,4.0,0.025,medium,researcher_defined_experimental_heuristic,False,abstract_unit
+pres_fin,Personal loan,loan,21,75,0.75,320,7.0,0.025,high,researcher_defined_experimental_heuristic,False,abstract_unit
+reca_fin,Direct debit,payments,18,99,1.2,45,0.8,0.025,low,researcher_defined_experimental_heuristic,False,abstract_unit
+recibo,Recibo,other,18,99,1.0,120,2.0,0.025,medium,researcher_defined_experimental_heuristic,False,abstract_unit
+tjcr_fin,Tjcr Fin,other,18,99,1.0,120,2.0,0.025,medium,researcher_defined_experimental_heuristic,False,abstract_unit
+valo_fin,Valo Fin,other,18,99,1.0,120,2.0,0.025,medium,researcher_defined_experimental_heuristic,False,abstract_unit
+viv_fin,Home account,accounts,18,99,0.85,90,1.5,0.025,low,researcher_defined_experimental_heuristic,False,abstract_unit

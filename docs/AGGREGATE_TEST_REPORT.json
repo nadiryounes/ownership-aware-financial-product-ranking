@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "tables": {
+    "T3_benchmark_top5": {
+      "status": "RECOMPUTED_MATCH",
+      "rows": 9,
+      "abs_tolerance": 1e-10
+    },
+    "T4_paired_NDCG5": {
+      "status": "RECOMPUTED_MATCH",
+      "rows": 10,
+      "abs_tolerance": 1e-10
+    },
+    "T5_hprr_ablations": {
+      "status": "RECOMPUTED_MATCH",
+      "rows": 15,
+      "abs_tolerance": 1e-10
+    },
+    "T6_top7": {
+      "status": "RECOMPUTED_MATCH",
+      "rows": 18,
+      "abs_tolerance": 1e-10
+    },
+    "T7_policy_reference_points": {
+      "status": "RECOMPUTED_MATCH",
+      "rows": 20,
+      "abs_tolerance": 1e-10
+    },
+    "T1_cohorts": {
+      "status": "COPIED_SOURCE_SUMMARY_NOT_RECOMPUTED",
+      "rows": 4
+    },
+    "T2_historical_correction": {
+      "status": "COPIED_SOURCE_SUMMARY_NOT_RECOMPUTED",
+      "rows": 13
+    }
+  },
+  "top5_rows": 81,
+  "top7_rows": 162,
+  "policy_rows": 900,
+  "fit_calls": 0,
+  "figures_regenerated": 3,
+  "figure_numbers": [
+    3,
+    4,
+    5
+  ],
+  "all_policy_mean_rows_reconciled": 100,
+  "limitations": "Aggregate arithmetic only. Paired intervals and p-values are source estimates, not re-sampled; T1/T2 copied. Plot rendering and floating point rounding can differ from original. No raw-data or model-fit replication."
+}

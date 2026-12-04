@@ -1,0 +1,9 @@
+cohort_scope,origin_role,origin_date,eligibility_regime,catalog_size,n_users,mean_candidates,median_candidates,std_candidates,min_candidates,q25_candidates,q75_candidates,max_candidates,n_zero_candidates,pct_zero_candidates,n_lt_5_candidates,pct_lt_5_candidates,n_lt_7_candidates,pct_lt_7_candidates
+P3_primary,validation_origin,20150728,ownership_only,24,10000,22.6262,23,1.53072135635,12,22,23,24,0,0,0,0,0,0
+P3_primary,validation_origin,20150728,ownership_plus_age,24,10000,20.9605,22,3.03507181399,0,21,22,24,77,0.77,93,0.93,93,0.93
+P3_primary,outer_cutoff,20151128,ownership_only,24,10000,22.6454,23,1.52836266287,12,22,23,24,0,0,0,0,0,0
+P3_primary,outer_cutoff,20151128,ownership_plus_age,24,10000,20.9255,22,3.01560261572,0,21,22,24,82,0.82,89,0.89,89,0.89
+P3_primary,outer_cutoff,20151228,ownership_only,24,10000,22.6534,23,1.51812348308,13,22,23,24,0,0,0,0,0,0
+P3_primary,outer_cutoff,20151228,ownership_plus_age,24,10000,20.9138,22,3.05393225371,0,21,22,24,88,0.88,95,0.95,95,0.95
+P3_primary,outer_cutoff,20160128,ownership_only,24,10000,22.6958,23,1.43557251536,11,22,24,24,0,0,0,0,0,0
+P3_primary,outer_cutoff,20160128,ownership_plus_age,24,10000,20.9672,22,2.96883909307,0,21,22,24,69,0.69,83,0.83,83,0.83

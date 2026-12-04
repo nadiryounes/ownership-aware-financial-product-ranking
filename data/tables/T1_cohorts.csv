@@ -1,0 +1,5 @@
+origin_date,role,eligible_population,sample_n,observed_adopters,censored,complete_followup,mean_candidates,precision5_ceiling,precision7_ceiling
+20150728,validation,829817,10000,727,48,9952,22.6262,0.0198,0.0142
+20151128,evaluation,906109,10000,753,75,9925,22.6454,0.02024,0.0144714285714
+20151228,evaluation,912021,10000,569,74,9926,22.6534,0.01498,0.0107
+20160128,evaluation,916269,10000,760,54,9946,22.6958,0.02298,0.0164714285714

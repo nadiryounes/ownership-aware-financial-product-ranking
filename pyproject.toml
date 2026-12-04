@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "digital-4739767-ownership-aware-ranking"
+version = "1.0.0"
+description = "Reproducibility package for Ownership-Aware Financial Product Ranking (MDPI Digital, digital-4739767)."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = {file = "LICENSE"}
+dependencies = [
+    "numpy==1.26.4",
+    "pandas==2.2.2",
+    "scipy==1.12.0",
+    "scikit-learn==1.4.2",
+    "PyYAML==6.0.3",
+    "matplotlib>=3.10,<3.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2", "joblib==1.5.3", "threadpoolctl==3.6.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["digital_4739767_*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "scripts/enset_operators"]
+testpaths = ["tests"]

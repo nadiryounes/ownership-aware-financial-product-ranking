@@ -1,0 +1,1577 @@
+{
+  "status": "CONSOLIDATED FROZEN PLAN (MISSION 04E FINAL); NOT EXECUTED ON SANTANDER; MISSION 05 CONSOLIDATED ACCEPTANCE REQUIRED",
+  "tuning_seed": 314159,
+  "cohort_seed": 20261130,
+  "fit_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "statistics_seed": 42,
+  "outer_cutoffs": [
+    "2015-11-28",
+    "2015-12-28",
+    "2016-01-28"
+  ],
+  "outer_horizon_months": 4,
+  "selection_origin": "2015-07-28",
+  "selection_outcome_months": [
+    "2015-08-28",
+    "2015-09-28",
+    "2015-10-28",
+    "2015-11-28"
+  ],
+  "selection_rule": "One shared pre-outer evaluation window. Select mean NDCG@5 on fixed cutoff-defined cohort, zero on empty truth. Freeze winning configurations for all outer origins.",
+  "tie_rule": "Within 1e-6 NDCG: fewer parameters / shorter training, then configuration_id lexical order.",
+  "candidate_grids": {
+    "global_popularity": {
+      "lookback_months": [
+        3,
+        6,
+        "all"
+      ],
+      "time_decay_half_life_months": [
+        null,
+        3,
+        6
+      ]
+    },
+    "segment_popularity": {
+      "lookback_months": [
+        3,
+        6,
+        "all"
+      ],
+      "clusters": [
+        3,
+        5,
+        8
+      ],
+      "time_decay_half_life_months": [
+        null,
+        3,
+        6
+      ]
+    },
+    "item_cf": {
+      "lookback_months": [
+        3,
+        6,
+        "all"
+      ],
+      "similarity": [
+        "cosine"
+      ],
+      "shrinkage": [
+        0,
+        10,
+        50
+      ]
+    },
+    "cluster_item_cf": {
+      "lookback_months": [
+        3,
+        6,
+        "all"
+      ],
+      "clusters": [
+        3,
+        5,
+        8
+      ],
+      "min_cluster_users": [
+        20,
+        100
+      ],
+      "shrinkage": [
+        0,
+        10
+      ]
+    },
+    "implicit_als": {
+      "factors": [
+        8,
+        16,
+        24
+      ],
+      "alpha": [
+        5.0,
+        20.0,
+        40.0
+      ],
+      "regularization": [
+        0.02,
+        0.08,
+        0.2
+      ],
+      "iterations": [
+        5,
+        10,
+        20
+      ]
+    },
+    "hprr": {
+      "logistic_C": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "class_weight": [
+        "balanced",
+        null
+      ],
+      "neighbors": [
+        25,
+        50,
+        100
+      ],
+      "auxiliary_weight": [
+        0.0,
+        0.2,
+        0.4
+      ]
+    },
+    "gradient_boosting": {
+      "implementation": [
+        "sklearn.ensemble.HistGradientBoostingClassifier"
+      ],
+      "max_iter": [
+        100,
+        200
+      ],
+      "learning_rate": [
+        0.05,
+        0.1
+      ],
+      "max_leaf_nodes": [
+        7,
+        15,
+        31
+      ],
+      "l2_regularization": [
+        0.0,
+        1.0
+      ]
+    },
+    "sequential_gru": {
+      "embedding_dim": [
+        8,
+        16
+      ],
+      "hidden_dim": [
+        16,
+        32
+      ],
+      "learning_rate": [
+        0.001,
+        0.003
+      ],
+      "weight_decay": [
+        0.0,
+        0.0001
+      ],
+      "max_epochs": [
+        30
+      ],
+      "batch_size": [
+        512
+      ]
+    }
+  },
+  "explicit_configurations": {
+    "global_popularity": [
+      {
+        "configuration_id": "global_popularity_01",
+        "lookback_months": 3,
+        "time_decay_half_life_months": null
+      },
+      {
+        "configuration_id": "global_popularity_02",
+        "lookback_months": 3,
+        "time_decay_half_life_months": 3
+      },
+      {
+        "configuration_id": "global_popularity_03",
+        "lookback_months": 3,
+        "time_decay_half_life_months": 6
+      },
+      {
+        "configuration_id": "global_popularity_04",
+        "lookback_months": 6,
+        "time_decay_half_life_months": null
+      },
+      {
+        "configuration_id": "global_popularity_05",
+        "lookback_months": 6,
+        "time_decay_half_life_months": 3
+      },
+      {
+        "configuration_id": "global_popularity_06",
+        "lookback_months": 6,
+        "time_decay_half_life_months": 6
+      },
+      {
+        "configuration_id": "global_popularity_07",
+        "lookback_months": "all",
+        "time_decay_half_life_months": null
+      },
+      {
+        "configuration_id": "global_popularity_08",
+        "lookback_months": "all",
+        "time_decay_half_life_months": 3
+      },
+      {
+        "configuration_id": "global_popularity_09",
+        "lookback_months": "all",
+        "time_decay_half_life_months": 6
+      }
+    ],
+    "segment_popularity": [
+      {
+        "configuration_id": "segment_popularity_01",
+        "lookback_months": 3,
+        "clusters": 3,
+        "time_decay_half_life_months": null
+      },
+      {
+        "configuration_id": "segment_popularity_02",
+        "lookback_months": 3,
+        "clusters": 3,
+        "time_decay_half_life_months": 3
+      },
+      {
+        "configuration_id": "segment_popularity_03",
+        "lookback_months": 3,
+        "clusters": 3,
+        "time_decay_half_life_months": 6
+      },
+      {
+        "configuration_id": "segment_popularity_04",
+        "lookback_months": 3,
+        "clusters": 5,
+        "time_decay_half_life_months": null
+      },
+      {
+        "configuration_id": "segment_popularity_05",
+        "lookback_months": 3,
+        "clusters": 5,
+        "time_decay_half_life_months": 6
+      },
+      {
+        "configuration_id": "segment_popularity_06",
+        "lookback_months": 3,
+        "clusters": 8,
+        "time_decay_half_life_months": null
+      },
+      {
+        "configuration_id": "segment_popularity_07",
+        "lookback_months": 3,
+        "clusters": 8,
+        "time_decay_half_life_months": 3
+      },
+      {
+        "configuration_id": "segment_popularity_08",
+        "lookback_months": 3,
+        "clusters": 8,
+        "time_decay_half_life_months": 6
+      },
+      {
+        "configuration_id": "segment_popularity_09",
+        "lookback_months": 6,
+        "clusters": 3,
+        "time_decay_half_life_months": null
+      },
+      {
+        "configuration_id": "segment_popularity_10",
+        "lookback_months": 6,
+        "clusters": 3,
+        "time_decay_half_life_months": 6
+      },
+      {
+        "configuration_id": "segment_popularity_11",
+        "lookback_months": 6,
+        "clusters": 5,
+        "time_decay_half_life_months": null
+      },
+      {
+        "configuration_id": "segment_popularity_12",
+        "lookback_months": 6,
+        "clusters": 5,
+        "time_decay_half_life_months": 3
+      },
+      {
+        "configuration_id": "segment_popularity_13",
+        "lookback_months": 6,
+        "clusters": 5,
+        "time_decay_half_life_months": 6
+      },
+      {
+        "configuration_id": "segment_popularity_14",
+        "lookback_months": 6,
+        "clusters": 8,
+        "time_decay_half_life_months": 3
+      },
+      {
+        "configuration_id": "segment_popularity_15",
+        "lookback_months": 6,
+        "clusters": 8,
+        "time_decay_half_life_months": 6
+      },
+      {
+        "configuration_id": "segment_popularity_16",
+        "lookback_months": "all",
+        "clusters": 3,
+        "time_decay_half_life_months": null
+      },
+      {
+        "configuration_id": "segment_popularity_17",
+        "lookback_months": "all",
+        "clusters": 3,
+        "time_decay_half_life_months": 3
+      },
+      {
+        "configuration_id": "segment_popularity_18",
+        "lookback_months": "all",
+        "clusters": 3,
+        "time_decay_half_life_months": 6
+      },
+      {
+        "configuration_id": "segment_popularity_19",
+        "lookback_months": "all",
+        "clusters": 5,
+        "time_decay_half_life_months": null
+      },
+      {
+        "configuration_id": "segment_popularity_20",
+        "lookback_months": "all",
+        "clusters": 5,
+        "time_decay_half_life_months": 3
+      },
+      {
+        "configuration_id": "segment_popularity_21",
+        "lookback_months": "all",
+        "clusters": 5,
+        "time_decay_half_life_months": 6
+      },
+      {
+        "configuration_id": "segment_popularity_22",
+        "lookback_months": "all",
+        "clusters": 8,
+        "time_decay_half_life_months": null
+      },
+      {
+        "configuration_id": "segment_popularity_23",
+        "lookback_months": "all",
+        "clusters": 8,
+        "time_decay_half_life_months": 3
+      },
+      {
+        "configuration_id": "segment_popularity_24",
+        "lookback_months": "all",
+        "clusters": 8,
+        "time_decay_half_life_months": 6
+      }
+    ],
+    "item_cf": [
+      {
+        "configuration_id": "item_cf_01",
+        "lookback_months": 3,
+        "similarity": "cosine",
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "item_cf_02",
+        "lookback_months": 3,
+        "similarity": "cosine",
+        "shrinkage": 10
+      },
+      {
+        "configuration_id": "item_cf_03",
+        "lookback_months": 3,
+        "similarity": "cosine",
+        "shrinkage": 50
+      },
+      {
+        "configuration_id": "item_cf_04",
+        "lookback_months": 6,
+        "similarity": "cosine",
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "item_cf_05",
+        "lookback_months": 6,
+        "similarity": "cosine",
+        "shrinkage": 10
+      },
+      {
+        "configuration_id": "item_cf_06",
+        "lookback_months": 6,
+        "similarity": "cosine",
+        "shrinkage": 50
+      },
+      {
+        "configuration_id": "item_cf_07",
+        "lookback_months": "all",
+        "similarity": "cosine",
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "item_cf_08",
+        "lookback_months": "all",
+        "similarity": "cosine",
+        "shrinkage": 10
+      },
+      {
+        "configuration_id": "item_cf_09",
+        "lookback_months": "all",
+        "similarity": "cosine",
+        "shrinkage": 50
+      }
+    ],
+    "cluster_item_cf": [
+      {
+        "configuration_id": "cluster_item_cf_01",
+        "lookback_months": 3,
+        "clusters": 3,
+        "min_cluster_users": 20,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_02",
+        "lookback_months": 3,
+        "clusters": 3,
+        "min_cluster_users": 20,
+        "shrinkage": 10
+      },
+      {
+        "configuration_id": "cluster_item_cf_03",
+        "lookback_months": 3,
+        "clusters": 3,
+        "min_cluster_users": 100,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_04",
+        "lookback_months": 3,
+        "clusters": 5,
+        "min_cluster_users": 20,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_05",
+        "lookback_months": 3,
+        "clusters": 5,
+        "min_cluster_users": 20,
+        "shrinkage": 10
+      },
+      {
+        "configuration_id": "cluster_item_cf_06",
+        "lookback_months": 3,
+        "clusters": 5,
+        "min_cluster_users": 100,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_07",
+        "lookback_months": 3,
+        "clusters": 5,
+        "min_cluster_users": 100,
+        "shrinkage": 10
+      },
+      {
+        "configuration_id": "cluster_item_cf_08",
+        "lookback_months": 3,
+        "clusters": 8,
+        "min_cluster_users": 20,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_09",
+        "lookback_months": 3,
+        "clusters": 8,
+        "min_cluster_users": 20,
+        "shrinkage": 10
+      },
+      {
+        "configuration_id": "cluster_item_cf_10",
+        "lookback_months": 3,
+        "clusters": 8,
+        "min_cluster_users": 100,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_11",
+        "lookback_months": 6,
+        "clusters": 3,
+        "min_cluster_users": 20,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_12",
+        "lookback_months": 6,
+        "clusters": 5,
+        "min_cluster_users": 20,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_13",
+        "lookback_months": 6,
+        "clusters": 5,
+        "min_cluster_users": 20,
+        "shrinkage": 10
+      },
+      {
+        "configuration_id": "cluster_item_cf_14",
+        "lookback_months": 6,
+        "clusters": 5,
+        "min_cluster_users": 100,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_15",
+        "lookback_months": 6,
+        "clusters": 5,
+        "min_cluster_users": 100,
+        "shrinkage": 10
+      },
+      {
+        "configuration_id": "cluster_item_cf_16",
+        "lookback_months": 6,
+        "clusters": 8,
+        "min_cluster_users": 100,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_17",
+        "lookback_months": "all",
+        "clusters": 3,
+        "min_cluster_users": 20,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_18",
+        "lookback_months": "all",
+        "clusters": 3,
+        "min_cluster_users": 20,
+        "shrinkage": 10
+      },
+      {
+        "configuration_id": "cluster_item_cf_19",
+        "lookback_months": "all",
+        "clusters": 3,
+        "min_cluster_users": 100,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_20",
+        "lookback_months": "all",
+        "clusters": 5,
+        "min_cluster_users": 20,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_21",
+        "lookback_months": "all",
+        "clusters": 5,
+        "min_cluster_users": 20,
+        "shrinkage": 10
+      },
+      {
+        "configuration_id": "cluster_item_cf_22",
+        "lookback_months": "all",
+        "clusters": 5,
+        "min_cluster_users": 100,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_23",
+        "lookback_months": "all",
+        "clusters": 8,
+        "min_cluster_users": 20,
+        "shrinkage": 0
+      },
+      {
+        "configuration_id": "cluster_item_cf_24",
+        "lookback_months": "all",
+        "clusters": 8,
+        "min_cluster_users": 20,
+        "shrinkage": 10
+      }
+    ],
+    "implicit_als": [
+      {
+        "configuration_id": "implicit_als_01",
+        "factors": 8,
+        "alpha": 5.0,
+        "regularization": 0.02,
+        "iterations": 5
+      },
+      {
+        "configuration_id": "implicit_als_02",
+        "factors": 8,
+        "alpha": 5.0,
+        "regularization": 0.08,
+        "iterations": 10
+      },
+      {
+        "configuration_id": "implicit_als_03",
+        "factors": 8,
+        "alpha": 5.0,
+        "regularization": 0.2,
+        "iterations": 20
+      },
+      {
+        "configuration_id": "implicit_als_04",
+        "factors": 8,
+        "alpha": 20.0,
+        "regularization": 0.08,
+        "iterations": 5
+      },
+      {
+        "configuration_id": "implicit_als_05",
+        "factors": 8,
+        "alpha": 20.0,
+        "regularization": 0.2,
+        "iterations": 5
+      },
+      {
+        "configuration_id": "implicit_als_06",
+        "factors": 8,
+        "alpha": 20.0,
+        "regularization": 0.2,
+        "iterations": 10
+      },
+      {
+        "configuration_id": "implicit_als_07",
+        "factors": 8,
+        "alpha": 40.0,
+        "regularization": 0.02,
+        "iterations": 10
+      },
+      {
+        "configuration_id": "implicit_als_08",
+        "factors": 8,
+        "alpha": 40.0,
+        "regularization": 0.08,
+        "iterations": 5
+      },
+      {
+        "configuration_id": "implicit_als_09",
+        "factors": 8,
+        "alpha": 40.0,
+        "regularization": 0.08,
+        "iterations": 20
+      },
+      {
+        "configuration_id": "implicit_als_10",
+        "factors": 8,
+        "alpha": 40.0,
+        "regularization": 0.2,
+        "iterations": 5
+      },
+      {
+        "configuration_id": "implicit_als_11",
+        "factors": 8,
+        "alpha": 40.0,
+        "regularization": 0.2,
+        "iterations": 20
+      },
+      {
+        "configuration_id": "implicit_als_12",
+        "factors": 16,
+        "alpha": 5.0,
+        "regularization": 0.08,
+        "iterations": 20
+      },
+      {
+        "configuration_id": "implicit_als_13",
+        "factors": 16,
+        "alpha": 5.0,
+        "regularization": 0.2,
+        "iterations": 20
+      },
+      {
+        "configuration_id": "implicit_als_14",
+        "factors": 16,
+        "alpha": 20.0,
+        "regularization": 0.02,
+        "iterations": 5
+      },
+      {
+        "configuration_id": "implicit_als_15",
+        "factors": 16,
+        "alpha": 20.0,
+        "regularization": 0.08,
+        "iterations": 5
+      },
+      {
+        "configuration_id": "implicit_als_16",
+        "factors": 16,
+        "alpha": 20.0,
+        "regularization": 0.08,
+        "iterations": 10
+      },
+      {
+        "configuration_id": "implicit_als_17",
+        "factors": 16,
+        "alpha": 20.0,
+        "regularization": 0.2,
+        "iterations": 5
+      },
+      {
+        "configuration_id": "implicit_als_18",
+        "factors": 24,
+        "alpha": 20.0,
+        "regularization": 0.02,
+        "iterations": 10
+      },
+      {
+        "configuration_id": "implicit_als_19",
+        "factors": 24,
+        "alpha": 20.0,
+        "regularization": 0.02,
+        "iterations": 20
+      },
+      {
+        "configuration_id": "implicit_als_20",
+        "factors": 24,
+        "alpha": 20.0,
+        "regularization": 0.2,
+        "iterations": 10
+      },
+      {
+        "configuration_id": "implicit_als_21",
+        "factors": 24,
+        "alpha": 20.0,
+        "regularization": 0.2,
+        "iterations": 20
+      },
+      {
+        "configuration_id": "implicit_als_22",
+        "factors": 24,
+        "alpha": 40.0,
+        "regularization": 0.02,
+        "iterations": 5
+      },
+      {
+        "configuration_id": "implicit_als_23",
+        "factors": 24,
+        "alpha": 40.0,
+        "regularization": 0.02,
+        "iterations": 10
+      },
+      {
+        "configuration_id": "implicit_als_24",
+        "factors": 24,
+        "alpha": 40.0,
+        "regularization": 0.02,
+        "iterations": 20
+      }
+    ],
+    "hprr": [
+      {
+        "configuration_id": "hprr_01",
+        "logistic_C": 0.1,
+        "class_weight": "balanced",
+        "neighbors": 25,
+        "auxiliary_weight": 0.0
+      },
+      {
+        "configuration_id": "hprr_02",
+        "logistic_C": 0.1,
+        "class_weight": "balanced",
+        "neighbors": 25,
+        "auxiliary_weight": 0.4
+      },
+      {
+        "configuration_id": "hprr_03",
+        "logistic_C": 0.1,
+        "class_weight": "balanced",
+        "neighbors": 100,
+        "auxiliary_weight": 0.0
+      },
+      {
+        "configuration_id": "hprr_04",
+        "logistic_C": 0.1,
+        "class_weight": "balanced",
+        "neighbors": 100,
+        "auxiliary_weight": 0.2
+      },
+      {
+        "configuration_id": "hprr_05",
+        "logistic_C": 0.1,
+        "class_weight": "balanced",
+        "neighbors": 100,
+        "auxiliary_weight": 0.4
+      },
+      {
+        "configuration_id": "hprr_06",
+        "logistic_C": 0.1,
+        "class_weight": null,
+        "neighbors": 25,
+        "auxiliary_weight": 0.0
+      },
+      {
+        "configuration_id": "hprr_07",
+        "logistic_C": 0.1,
+        "class_weight": null,
+        "neighbors": 25,
+        "auxiliary_weight": 0.2
+      },
+      {
+        "configuration_id": "hprr_08",
+        "logistic_C": 0.1,
+        "class_weight": null,
+        "neighbors": 25,
+        "auxiliary_weight": 0.4
+      },
+      {
+        "configuration_id": "hprr_09",
+        "logistic_C": 0.1,
+        "class_weight": null,
+        "neighbors": 50,
+        "auxiliary_weight": 0.0
+      },
+      {
+        "configuration_id": "hprr_10",
+        "logistic_C": 0.1,
+        "class_weight": null,
+        "neighbors": 50,
+        "auxiliary_weight": 0.2
+      },
+      {
+        "configuration_id": "hprr_11",
+        "logistic_C": 0.1,
+        "class_weight": null,
+        "neighbors": 100,
+        "auxiliary_weight": 0.4
+      },
+      {
+        "configuration_id": "hprr_12",
+        "logistic_C": 1.0,
+        "class_weight": "balanced",
+        "neighbors": 25,
+        "auxiliary_weight": 0.0
+      },
+      {
+        "configuration_id": "hprr_13",
+        "logistic_C": 1.0,
+        "class_weight": "balanced",
+        "neighbors": 25,
+        "auxiliary_weight": 0.2
+      },
+      {
+        "configuration_id": "hprr_14",
+        "logistic_C": 1.0,
+        "class_weight": "balanced",
+        "neighbors": 25,
+        "auxiliary_weight": 0.4
+      },
+      {
+        "configuration_id": "hprr_15",
+        "logistic_C": 1.0,
+        "class_weight": "balanced",
+        "neighbors": 50,
+        "auxiliary_weight": 0.0
+      },
+      {
+        "configuration_id": "hprr_16",
+        "logistic_C": 1.0,
+        "class_weight": null,
+        "neighbors": 50,
+        "auxiliary_weight": 0.4
+      },
+      {
+        "configuration_id": "hprr_17",
+        "logistic_C": 10.0,
+        "class_weight": "balanced",
+        "neighbors": 25,
+        "auxiliary_weight": 0.0
+      },
+      {
+        "configuration_id": "hprr_18",
+        "logistic_C": 10.0,
+        "class_weight": "balanced",
+        "neighbors": 25,
+        "auxiliary_weight": 0.2
+      },
+      {
+        "configuration_id": "hprr_19",
+        "logistic_C": 10.0,
+        "class_weight": "balanced",
+        "neighbors": 25,
+        "auxiliary_weight": 0.4
+      },
+      {
+        "configuration_id": "hprr_20",
+        "logistic_C": 10.0,
+        "class_weight": "balanced",
+        "neighbors": 50,
+        "auxiliary_weight": 0.0
+      },
+      {
+        "configuration_id": "hprr_21",
+        "logistic_C": 10.0,
+        "class_weight": "balanced",
+        "neighbors": 100,
+        "auxiliary_weight": 0.2
+      },
+      {
+        "configuration_id": "hprr_22",
+        "logistic_C": 10.0,
+        "class_weight": "balanced",
+        "neighbors": 100,
+        "auxiliary_weight": 0.4
+      },
+      {
+        "configuration_id": "hprr_23",
+        "logistic_C": 10.0,
+        "class_weight": null,
+        "neighbors": 25,
+        "auxiliary_weight": 0.4
+      },
+      {
+        "configuration_id": "hprr_24",
+        "logistic_C": 10.0,
+        "class_weight": null,
+        "neighbors": 50,
+        "auxiliary_weight": 0.0
+      }
+    ],
+    "gradient_boosting": [
+      {
+        "configuration_id": "gradient_boosting_01",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_02",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0
+      },
+      {
+        "configuration_id": "gradient_boosting_03",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_04",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 1.0
+      },
+      {
+        "configuration_id": "gradient_boosting_05",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_06",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 1.0
+      },
+      {
+        "configuration_id": "gradient_boosting_07",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_08",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0
+      },
+      {
+        "configuration_id": "gradient_boosting_09",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_10",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 1.0
+      },
+      {
+        "configuration_id": "gradient_boosting_11",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_12",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 1.0
+      },
+      {
+        "configuration_id": "gradient_boosting_13",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_14",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0
+      },
+      {
+        "configuration_id": "gradient_boosting_15",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_16",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 1.0
+      },
+      {
+        "configuration_id": "gradient_boosting_17",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_18",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 1.0
+      },
+      {
+        "configuration_id": "gradient_boosting_19",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_20",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0
+      },
+      {
+        "configuration_id": "gradient_boosting_21",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_22",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 1.0
+      },
+      {
+        "configuration_id": "gradient_boosting_23",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 0.0
+      },
+      {
+        "configuration_id": "gradient_boosting_24",
+        "implementation": "sklearn.ensemble.HistGradientBoostingClassifier",
+        "max_iter": 200,
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 1.0
+      }
+    ],
+    "sequential_gru": [
+      {
+        "configuration_id": "sequential_gru_01",
+        "embedding_dim": 8,
+        "hidden_dim": 16,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_02",
+        "embedding_dim": 8,
+        "hidden_dim": 16,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_03",
+        "embedding_dim": 8,
+        "hidden_dim": 16,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_04",
+        "embedding_dim": 8,
+        "hidden_dim": 16,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_05",
+        "embedding_dim": 8,
+        "hidden_dim": 32,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_06",
+        "embedding_dim": 8,
+        "hidden_dim": 32,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_07",
+        "embedding_dim": 8,
+        "hidden_dim": 32,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_08",
+        "embedding_dim": 8,
+        "hidden_dim": 32,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_09",
+        "embedding_dim": 16,
+        "hidden_dim": 16,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_10",
+        "embedding_dim": 16,
+        "hidden_dim": 16,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_11",
+        "embedding_dim": 16,
+        "hidden_dim": 16,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_12",
+        "embedding_dim": 16,
+        "hidden_dim": 16,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_13",
+        "embedding_dim": 16,
+        "hidden_dim": 32,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_14",
+        "embedding_dim": 16,
+        "hidden_dim": 32,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_15",
+        "embedding_dim": 16,
+        "hidden_dim": 32,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0,
+        "max_epochs": 30,
+        "batch_size": 512
+      },
+      {
+        "configuration_id": "sequential_gru_16",
+        "embedding_dim": 16,
+        "hidden_dim": 32,
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001,
+        "max_epochs": 30,
+        "batch_size": 512
+      }
+    ]
+  },
+  "budget": {
+    "max_configs_per_family": 24,
+    "cpu_hours_per_family": 12,
+    "gpu_hours_per_family": 6,
+    "cpu_threads": 12,
+    "tuning_seeds_per_config": [
+      42
+    ],
+    "refit_seeds": [
+      42,
+      123,
+      2026
+    ],
+    "note": "Equal configuration/time ceilings, not equal FLOPs. Smaller finite grids exhaust early. Report all completed and censored runs; never promote an incomplete configuration."
+  },
+  "hprr_fixed_components": {
+    "auxiliary_weights": {
+      "cluster_item_cf": 0.35,
+      "als": 0.3,
+      "segment_popularity": 0.2,
+      "demographic_propensity": 0.15
+    },
+    "max_positive_pairs": 50000,
+    "negatives_per_positive": 4,
+    "logistic_solver": "lbfgs",
+    "logistic_max_iter": 1000,
+    "source_feature_count": 8,
+    "historical_variant": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "neighbors": 50,
+      "auxiliary_weight": 0.2
+    }
+  },
+  "hprr_ablations": [
+    "logistic_only",
+    "auxiliary_only",
+    "full",
+    "drop_customer_training_product_count",
+    "drop_age",
+    "drop_seniority_months",
+    "drop_all_three_user_constant_features",
+    "drop_cluster_item_cf",
+    "drop_als",
+    "drop_segment_popularity",
+    "drop_demographic_propensity",
+    "drop_product_popularity",
+    "demographic_profile_only",
+    "hprr_standardized_logistic",
+    "hprr_user_product_interactions",
+    "hprr_standardized_with_interactions"
+  ],
+  "negative_sampling_factor": [
+    "historical_transition_unobserved",
+    "cutoff_owned_and_horizon_positive_excluded"
+  ],
+  "ablation_rule": "Use selected full-model hyperparameters for attribution; no per-ablation test-driven retuning. Refit for each feature ablation and sampling policy. Auxiliary-only has no logistic head.",
+  "mc_nba": {
+    "value_weights": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "relevance_weight": "1-value_weight",
+    "soft_category_cap": 2,
+    "mmr_lambdas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "mmr_similarity": "1 if same predefined product category else 0",
+    "policy_age_rules": "separate experimental policy only; never common relevance/candidate definition",
+    "selection": "Primary value weight0.2 fixed; remaining points descriptive Pareto sweep; no winner selected on outer outcomes."
+  },
+  "sequential": {
+    "status": "CONDITIONAL",
+    "input": "monthly multi-hot acquisition baskets, ordered months; no artificial order within simultaneous acquisitions",
+    "architecture": "single-layer GRU; 24 sigmoid product outputs; concatenate pre-origin static features only if declared before running",
+    "min_history_months": 3,
+    "max_history_months": 6,
+    "cold_start": "common cutoff popularity fallback recorded separately",
+    "loss": "binary cross-entropy on eligible products with known horizon labels; no unknown treated as negative",
+    "early_stopping": "not on outer test; epoch chosen from shared prior validation, patience5, max30"
+  },
+  "metrics": [
+    "precision@5",
+    "recall@5",
+    "ndcg@5",
+    "map@5",
+    "hitrate@5",
+    "f1@5",
+    "coverage",
+    "ncv@5",
+    "list_length"
+  ],
+  "statistics": {
+    "bootstrap": 1000,
+    "permutations": 10000,
+    "ci": 0.95,
+    "holm": "prespecified comparison families in EXPERIMENTAL_PROTOCOL.md",
+    "p_min": 9.999000099990002e-05,
+    "sampling_unit": "customer; repeated origin results remain clustered by customer when pooled"
+  },
+  "no_new_test_results_consulted": true,
+  "historical_test_previously_consulted": true,
+  "schema_version": "2.2-mission04e",
+  "parent_mission_03_plan_sha256": "e4f6e4a586beb4294ed5b2ca9f917041968ac0020c775538bdd19862a3b8a312",
+  "consolidated_at_utc": "2026-12-01T10:57:18Z",
+  "ablation_and_policy_seed_protocol": {
+    "primary_mode": "primary_3_seeds",
+    "primary_seeds": [
+      42,
+      123,
+      2026
+    ],
+    "exploratory_mode": "exploratory_single_seed",
+    "exploratory_seed": [
+      42
+    ],
+    "rule": "Primary manuscript tables for ablations and MC-NBA/MMR policies use all 3 preregistered fit_seeds [42, 123, 2026] with seed-averaged customer-clustered paired inference. Exploratory single-seed mode is explicitly tagged and never presented as a 3-seed evaluation."
+  },
+  "hprr_03b_additions": {
+    "standardization": {
+      "ablation_id": "hprr_standardized_logistic",
+      "rationale": "Equalizes L2 regularization penalty across score features in [0,1] and large-scale user features (age, seniority_months, training_product_count)."
+    },
+    "user_product_interactions": {
+      "ablation_id": "hprr_user_product_interactions",
+      "interaction_pairs": [
+        [
+          "age",
+          "product_popularity"
+        ],
+        [
+          "age",
+          "als_score"
+        ],
+        [
+          "seniority_months",
+          "product_popularity"
+        ],
+        [
+          "seniority_months",
+          "cluster_item_cf_score"
+        ],
+        [
+          "customer_training_product_count",
+          "product_popularity"
+        ],
+        [
+          "customer_training_product_count",
+          "als_score"
+        ]
+      ],
+      "rationale": "Tests whether user attributes alter within-user product ordering directly through item interactions rather than only via logit shift or refit confounding."
+    }
+  },
+  "negative_sampling_configurations": {
+    "primary_corrected": {
+      "mode": "corrected_temporal",
+      "negatives_per_positive": 4,
+      "replace": false,
+      "distribution": "uniform",
+      "exclude_censored_horizons": true,
+      "require_exact_origin_snapshot": true,
+      "include_non_adopter_negatives": false,
+      "weighting": "unit"
+    },
+    "historical_repro": {
+      "mode": "historical_repro",
+      "protocol_track": "historical_reproduction_quarantined",
+      "negatives_per_positive": 4,
+      "replace": false,
+      "distribution": "uniform",
+      "exclude_censored_horizons": false,
+      "require_exact_origin_snapshot": false,
+      "include_non_adopter_negatives": false,
+      "weighting": "unit"
+    },
+    "sensitivity_variants": [
+      {
+        "id": "ratio_1",
+        "negatives_per_positive": 1,
+        "replace": false,
+        "distribution": "uniform",
+        "weighting": "unit"
+      },
+      {
+        "id": "ratio_2",
+        "negatives_per_positive": 2,
+        "replace": false,
+        "distribution": "uniform",
+        "weighting": "unit"
+      },
+      {
+        "id": "ratio_8",
+        "negatives_per_positive": 8,
+        "replace": false,
+        "distribution": "uniform",
+        "weighting": "unit"
+      },
+      {
+        "id": "with_replacement",
+        "negatives_per_positive": 4,
+        "replace": true,
+        "distribution": "uniform",
+        "weighting": "unit"
+      },
+      {
+        "id": "popularity_weighted",
+        "negatives_per_positive": 4,
+        "replace": false,
+        "distribution": "popularity_weighted",
+        "popularity_exponent": 0.75,
+        "weighting": "unit"
+      },
+      {
+        "id": "inverse_duplicate_weighted",
+        "negatives_per_positive": 4,
+        "replace": false,
+        "distribution": "uniform",
+        "weighting": "inverse_pair_frequency"
+      },
+      {
+        "id": "carry_forward_stale_snapshot",
+        "negatives_per_positive": 4,
+        "replace": false,
+        "distribution": "uniform",
+        "require_exact_origin_snapshot": false,
+        "weighting": "unit"
+      },
+      {
+        "id": "population_aligned_non_adopters",
+        "negatives_per_positive": 4,
+        "replace": false,
+        "distribution": "uniform",
+        "include_non_adopter_negatives": true,
+        "non_adopter_negative_ratio": 2.0,
+        "weighting": "unit"
+      }
+    ]
+  },
+  "validation_maturity_option_c": {
+    "selected_resolution": "Option C (Mission 04E unified threshold)",
+    "preregistered_selection_origin": "2015-07-28",
+    "common_horizon_months": 4,
+    "primary_gru_min_history_months_validation": 2,
+    "primary_gru_min_history_months_outer": 2,
+    "validation_and_outer_threshold_identical": true,
+    "separate_sensitivity_min_history_months": [
+      3
+    ],
+    "outer_retuning_prohibited_for_sensitivity": true,
+    "validation_origin_shifted": false,
+    "supervised_horizon_shortened": false,
+    "mature_4m_origins_before_20150728": [
+      "2015-02-28",
+      "2015-03-28"
+    ],
+    "gru_option_c_policy": "Preserve 2015-07-28 validation cutoff and strict 4-month horizon without leakage. Use a common primary threshold of 2 observed snapshots identically across validation and outer origins with continuous calendar sequences, explicit observation masks, masked hidden-state recurrence, and documented cold-start popularity fallback. Higher thresholds (e.g. 3 snapshots) are evaluated only as separate frozen-winner sensitivity analyses without outer hyperparameter selection.",
+    "reference_report": "GRU_VALIDATION_OPTION_C.md"
+  },
+  "pre_tuning_benchmark_gate": {
+    "required_by": "Mission 03B complement #4, Mission 04C M04-12, Mission 04E M04D-02/M04D-07",
+    "target_mission": "Mission 05 on ENSET gpu-a10-1-2",
+    "scales": [
+      "smoke_1024",
+      "medium_4096",
+      "large_cpu_25000",
+      "representative_enset_100000_200000"
+    ],
+    "tuning_locked_until_consolidated_mission_05_receipt_pass": true
+  },
+  "parameter_wiring_verification": {
+    "status": "PASS",
+    "search_plan_sha256": "2e348f6e64c15d4a71042dcc04b04f247b0ea7a64263de642c8ce47cdc598406",
+    "families_validated": 8,
+    "config_counts": {
+      "global_popularity": 9,
+      "segment_popularity": 24,
+      "item_cf": 9,
+      "cluster_item_cf": 24,
+      "implicit_als": 24,
+      "hprr": 24,
+      "gradient_boosting": 24,
+      "sequential_gru": 16
+    },
+    "total_candidate_configs": 154,
+    "hprr_ablations_validated": 16,
+    "dead_parameters_found": 0
+  }
+}

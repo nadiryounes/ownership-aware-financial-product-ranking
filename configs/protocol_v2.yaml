@@ -1,0 +1,71 @@
+project: DIGITAL-4739767
+mission: 04E
+protocols:
+  P0:
+    role: historical_reproduction
+    n_users: 10000
+    hprr_ndcg5_ref: 0.5723422329514002
+  P1:
+    role: historical_corrected_mission02_A
+    n_users: 10000
+    hprr_ndcg5_ref: 0.5894574603567414
+  P2:
+    role: historical_conditional_mission02_B
+    n_users: 7927
+    hprr_ndcg5_ref: 0.7436072415248409
+  P3:
+    role: primary_future_independent
+    max_users: 10000
+    cohort_seed: 20261130
+    require_exact_snapshot: true
+    require_all_24_known: true
+    require_min_one_candidate: true
+    empty_truth_score: 0.0
+    estimands:
+      primary: observed_eligible_acquisitions_on_fixed_p3_cutoff_cohort
+      secondary: uncensored_complete_followup_known_ownership_subpopulation
+      partition: 4way_mutually_exclusive_exhaustive_summing_to_cohort_users
+temporal_schedule:
+  validation_origin: '2015-07-28'
+  outer_origins:
+  - '2015-11-28'
+  - '2015-12-28'
+  - '2016-01-28'
+  horizon_months: 4
+  multi_origin_supervised_fitting: true
+  stale_snapshot_policy_primary: strict_exact_only
+  stale_snapshot_policy_sensitivity: carry_forward_stale
+  gru_validation_resolution: option_c_common_2_observed_snapshots_primary_with_3_snapshot_sensitivity
+  gru_primary_min_history_months: 2
+  gru_sensitivity_min_history_months:
+  - 3
+ablations_and_policies:
+  ablation_seed_mode_primary: primary_3_seeds
+  policy_seed_mode_primary: primary_3_seeds
+  exploratory_single_seed_clearly_labeled: true
+  relevance_normalization: eligible_candidates_only
+  fair_comparison_regimes:
+  - ownership_only
+  - ownership_plus_age
+  mc_nba_and_mmr_eligibility_parity: true
+  catalog_alignment_enforced: true
+negative_sampling_comparisons:
+  integrated_in_runner: true
+  corrected_arms_inadmissible_negatives_allowed: 0
+  historical_repro_quarantined: true
+seeds:
+  cohort_seed: 20261130
+  tuning_seed: 314159
+  fit_seeds:
+  - 42
+  - 123
+  - 2026
+  statistics_seed: 42
+inference:
+  bootstrap_replications: 1000
+  ci_level: 0.95
+  permutation_replications: 10000
+  plus_one_correction: true
+  p_min_resolution: 9.999000099990002e-05
+  holm_alpha: 0.05
+  multi_origin_pooling: customer_clustered_equal_origin_weight

@@ -1,0 +1,56 @@
+{
+  "schema_version": "m14-release-candidate-provenance-v2",
+  "scope": "Local final software/aggregate release package; not a published repository",
+  "manuscript_id": "digital-4739767",
+  "source_m14_preparation_archive_sha256": "7420f87fce774ebdc1c211cf38e76dcc8c90da48b78007cc31ac5b1fcfe283dd",
+  "source_m12f_archive_sha256": "5ff8fbaadbf13f0477397fd44aeb5ec5ca10636130ace840cdff0a37f2ec4f65",
+  "source_aggregate_sha256": {
+    "m02": "efd171ad64177270bd01dab1e017e3d0540d034755b94082a5355fc07bd1de9f",
+    "m06": "8c5fad5d26567db9b4fa5abe6d35a7071c32a3e7442e89d6efd6ef122a08a7f1",
+    "m07": "1f0a09ca2b2afb4f32f22627e6529bf0997546b7c34399004ef5813689f20208",
+    "m08": "eea31718e9339cfb12e46748c1517f406dd36855cfafffe17fc8f6d59e2647d4",
+    "m12e2": "413a02e69aab673a171c6386ae2cea665e6db528cb4a2a002661e26268e3312c"
+  },
+  "frozen_m06_source_files_verified": 14,
+  "frozen_m06_code_sha256": "7150fae9318c1de83d21318ff197ee3d30afb6c8f0c7a641ef0b6f4115c51eb6",
+  "corrected_b01_source_available": true,
+  "corrected_b01_path": "src/digital_4739767_m7c/b01_ownership_gbdt.py",
+  "corrected_b01_sha256": "339b63e5c78a0ab1d7f17d8880f3a33c951b152d432da29440ccc78c6de77d31",
+  "historical_b01_excluded": [
+    {
+      "archive": "DIGITAL_4739767_MISSION_07_C.zip / DIGITAL_4739767_MISSION_08_A.zip",
+      "sha256": "f12be6d936fa00fd8aadef5e3039bda305bbd4cf4646507a1d82a075b92b08e0",
+      "status": "STRICTLY_EXCLUDED_FROM_ALL_ACTIVE_PATHS"
+    }
+  ],
+  "figures_status": "M17C_FINAL_PNG_SVG_COPIED_BYTE_FOR_BYTE",
+  "enset_attested_training_environment": {
+    "source": "DIGITAL_4739767_M06_FINAL_AGGREGATE.json software_versions",
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.12.0",
+    "scikit-learn": "1.4.2",
+    "torch": "2.11.0+cu128",
+    "PyYAML": "6.0.3",
+    "xgboost": null,
+    "lightgbm": null
+  },
+  "aggregate_csv_changes": [
+    "All 34 aggregate CSVs copied byte-for-byte from M14 preparation (derived from M12-F / M12-E2 corrected results; supervised_pair_sha256 already excluded from B02).",
+    "Two supplemental aggregate tables copied byte-for-byte from M17-C; all 34 original public candidate aggregate CSVs unchanged."
+  ],
+  "cli_wrapper_fixes": [
+    "scripts/run_experiment.py line 95: escaped '85%' to '85%%' in argparse help string so --help exits cleanly without TypeError (frozen src/digital_4739767_m4/ untouched; compute_pipeline_code_sha256() == 7150fae9318c1de83d21318ff197ee3d30afb6c8f0c7a641ef0b6f4115c51eb6).",
+    "17 nested operator wrappers: repository root resolution; C13 probe uses adjacent script. Frozen source modules unchanged."
+  ],
+  "authorization_documents_included": false,
+  "reviewer_reports_included": false,
+  "raw_santander_data_included": false,
+  "private_caches_or_scores_included": false,
+  "license_selected": true,
+  "software_license": "MIT",
+  "source_m17c_archive_sha256": "d2ab9685848acc0316b770f768f2ce98b6a5791d2efe530f193b89381bc2e663",
+  "source_m14_candidate_sha256": "23b94b8a15d1416e94844e6c4444c5cb0ae03d3750acb4f0e01ae71545dfb9d9",
+  "publication_performed": false
+}

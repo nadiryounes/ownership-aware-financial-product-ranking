@@ -1,0 +1,13 @@
+# Level 2 — CPU scientific training & post-processing stack.
+# Directly attested by ENSET M06 aggregate manifest (Python 3.12.3; xgboost=null, lightgbm=null):
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.12.0
+scikit-learn==1.4.2
+PyYAML==6.0.3
+# Non-attested plotting / test / transitive helper pins from local verification environment
+# (ENSET M06 software_versions did not record exact matplotlib/joblib/threadpoolctl/pytest versions):
+matplotlib==3.11.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+pytest==8.4.2
